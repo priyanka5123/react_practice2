@@ -13,6 +13,7 @@ import Search from './search.jsx';
 import Parent from './Parent.jsx';
 import Reusablecard from './card.jsx'
 import Timer from './Timer.jsx';
+import Counter from './counter.jsx';
 
 function kwtohp(kw) {
   return kw * 1.36;
@@ -32,6 +33,7 @@ function App() {
   return (
     <>
     <div className='App'>
+      <Counter />
       <Timer />
       <Reusablecard />
       <Parent/>
